@@ -1,0 +1,15 @@
+{
+  "name": "simplyout",
+  "description": "The SimplyOut plugin for Claude Code.",
+  "owner": {
+    "name": "SimplyOut",
+    "email": "support@simplyout.app"
+  },
+  "plugins": [
+    {
+      "name": "simplyout",
+      "source": "./",
+      "description": "Publish and host a website or small app from your AI chat, and choose who can open it."
+    }
+  ]
+}

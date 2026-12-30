@@ -1,0 +1,14 @@
+{
+  "name": "simplyout",
+  "displayName": "SimplyOut",
+  "version": "0.1.0",
+  "description": "Publish and host a website or small app from your AI chat, and choose who can open it.",
+  "author": {
+    "name": "SimplyOut",
+    "url": "https://simplyout.app"
+  },
+  "homepage": "https://simplyout.app",
+  "repository": "https://github.com/simplyout/simplyout-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://simplyout.app/legal/privacy"
+}

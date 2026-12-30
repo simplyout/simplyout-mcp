@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.simplyout/simplyout",
+  "title": "SimplyOut",
+  "description": "Publish and host a website or small app from your AI chat, and choose who can open it.",
+  "version": "0.1.0",
+  "websiteUrl": "https://simplyout.app",
+  "icons": [
+    {
+      "src": "https://simplyout.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://simplyout.app/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://simplyout.app/mcp/v1"
+    }
+  ]
+}

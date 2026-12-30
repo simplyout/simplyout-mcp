@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "simplyout": {
+      "type": "http",
+      "url": "https://simplyout.app/mcp/v1"
+    }
+  }
+}
