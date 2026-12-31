@@ -27,6 +27,18 @@ codex mcp add simplyout --url https://simplyout.app/mcp/v1
 codex mcp login simplyout
 ```
 
+**Kiro:**
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=simplyout&config=%7B%22url%22%3A%22https%3A%2F%2Fsimplyout.app%2Fmcp%2Fv1%22%7D)
+
+Or in Kiro CLI:
+
+```sh
+kiro-cli mcp add --name simplyout --url https://simplyout.app/mcp/v1 --scope global
+```
+
+Sign in at [simplyout.app](https://simplyout.app) first, because Kiro waits only one minute for the sign-in. Then type `/mcp auth simplyout` in Kiro CLI and allow the connection.
+
 **Other clients:** see the [connection guide](https://simplyout.app/docs/connect).
 
 ## Try it
