@@ -1,7 +1,7 @@
 {
   "name": "simplyout",
   "displayName": "SimplyOut",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Publish and host a website or small app from your AI chat, and choose who can open it.",
   "author": {
     "name": "SimplyOut",

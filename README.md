@@ -2,7 +2,7 @@
 
 Publish and host a website or small app from your AI chat, and choose who can open it.
 
-[SimplyOut](https://simplyout.app) is a hosting service with a remote MCP server. Your assistant connects to it, sends the page or app you made together, and gives you a preview link. Nothing goes live until a person confirms it.
+[SimplyOut](https://simplyout.app) is a hosting service with a remote MCP server. Your assistant connects to it, sends the page or app you made together, and gives you a preview link. It goes live when you ask for it.
 
 - **Endpoint:** `https://simplyout.app/mcp/v1` (Streamable HTTP)
 - **Sign-in:** OAuth in your browser, no API key
@@ -45,7 +45,7 @@ Sign in at [simplyout.app](https://simplyout.app) first, because Kiro waits only
 
 > Make a one-page site about pottery and publish it with SimplyOut.
 
-You get a preview link that only you can open. When it looks right, ask to go live and confirm it in your browser.
+You get a preview link that only you can open. When it looks right, tell the assistant to go live and send people the link.
 
 ## What the assistant can do
 
@@ -57,7 +57,7 @@ You get a preview link that only you can open. When it looks right, ask to go li
 | Choose who can open the page | `get_gate_status`, `change_access` |
 | See versions and logs | `list_app_revisions`, `get_logs` |
 
-Going live and opening a page to more people always wait for an Owner or Admin to confirm.
+When an Owner or Admin asks to go live, the page goes live. SimplyOut first asks for a confirmation when it finds personal data or when a protected page would open to more people. Opening access and rolling back the live page always need one. An Owner or Admin can also turn on a confirmation before every go-live, under Team, Organization.
 
 ## This repository
 
